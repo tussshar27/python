@@ -1,5 +1,8 @@
 # code with harry
 
+#Python 2: <> and != both worked.
+#Python 3: <> is invalid. Use !=.
+
 # everythng in python is object
 a = 10
 b = 20
@@ -293,7 +296,7 @@ print(k)
 l1.extend(l2)       #appending l1 with l2
 print(l1)
 
-# tuple and string are similar to list, we cant change it like list.
+# tuple and string are similar to list , but we cant change it like list.
 t = (2,3,45,8,34,"Tushar", True, 7)
 
 # all methods in tuple are same as in list, just that yoo can't change tuple
@@ -503,7 +506,15 @@ else:
 
 # excepton handling
 # try - except
-
+a = 10
+b = 10
+try:
+    if a==b:
+        print('a is eq to b')
+    
+except Exception as e:
+    print(e)
+    
 try:
     # a = int(input("Enter number:"))
     a = 10
@@ -657,13 +668,13 @@ print(os.getcwd())
 
 
 # local and global variable
-# a local variale is a variable which is defined in a function
-# were as, global variable is a variable which is defined outside the function or can be declared inside a function but using global keyword and can be accessed anywhere.
+# a local variable is a variable which is defined in a function
+# whereas a global variable is a variable which is defined outside the function or can be declared inside a function but using global keyword and can be accessed anywhere.
 
 x = 5
 
 def myfunc():
-    global x.           #tells py to use global x instead of creating a new local var.
+    global x           #tells py to use global x instead of creating a new local var.
     x = 10
     y = 15
     print(x)
@@ -912,6 +923,13 @@ def hello():
 
 hello()
 
+#op:
+Good Morning
+Hello World!
+Bye, Good day to you!
+
+
+** Process exited - Return Code: 0 **
 
 # *args are the way to take all the arguments as tuples,
 # **kwargs are  the way to take all the arguments as dictionaries
