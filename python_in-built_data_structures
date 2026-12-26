@@ -1,1 +1,206 @@
+list, string, tuple, set, dictionary
+
+LIST:
+can store elements of different datatypes
+ordered: elements are stored in same order as they were inserted
+mutable: can be changed, updated, added or removed the elements
+element index starts from 0.
+[] brackets are used to create a list
+
+# creating a list
+a = [10, 20, "GfG", 40, True]
+print(a)
+
+# creating a list by converting any tuple, string or list
+a = list((1, 2, 3, 'apple', 4.5))  
+print(a)
+
+b = list("GFG")
+print(b)
+
+#accessing elements
+NOTE: indexing of list starts from 0 from the start and -1 from the end
+a = [0,1,2,3,4]
+b = [-5,-4,-3,-2,-1]
+eg,
+a = [10, 20, 30]
+print(a[0])  10
+print(a[-1])  30
+print(a[:])   [0,1,2,3,4]
+print(a[::-1]) [4,3,2,1,0]  
+
+#adding elements
+append()
+a = [1, 2]
+a.append(3)
+print(a)
+[1, 2, 3]
+
+insert(index,value)  adds an element at specific position
+a = [1, 3]
+a.insert(1, 2)
+print(a)
+[1, 2, 3]
+
+extend()  adds multiple elements to the end of list
+a = [1, 2]
+a.extend([3, 4])
+print(a)
+[1, 2, 3, 4]
+
+#updating element
+a = [10, 20, 30, 40, 50]
+a[1] = 25 
+print(a)
+[10, 25, 30, 40, 50]
+
+#removing element
+only first occurance is removed.
+a = [1, 2, 3, 2]
+a.remove(2)
+print(a)
+[1, 3, 2]
+
+pop: removes the element at the specific index or the last index if no index is provided.
+a = [1, 2, 3]
+a.pop()
+print(a)
+[1, 2]
+
+a = [1, 2, 3]
+a.pop(1)
+print(a)
+[1, 3]
+
+clear: clear the list
+a = [1, 2, 3]
+a.clear()
+print(a)
+[]
+
+#iterating over list
+a = ['apple', 'banana', 'cherry']
+for item in a:
+    print(item)
+apple
+banana
+cherry
+
+#nested list
+list that contains another list
+a = [[1, 2], [3, 4]]
+print(a[0])
+print(a[1][0])
+[1, 2]
+3
+
+
+
+STRING:
+s = "ABCDEF"
+print(s[1:4])    
+print(s[:3])     
+print(s[3:])    
+print(s[::-1])
+
+
+
+SET:
+store unique values of different datatypes
+duplicates are removed automatically
+unordered: elements do not maintain any specific order as they are added
+s = {10, 50, 20}
+print(s)
+print(type(s))
+{10, 50, 20}
+<class 'set'>
+
+#converting to set
+s = set(["a", "b", "c"])
+print(s)
+{'b', 'a', 'c'}
+
+#adding elements
+s = {"a", "b", "c"}
+s.add("d")
+print(s)
+{'c', 'd', 'a', 'b'}
+
+#clear
+s = {1, 2, 3}
+s.clear()
+print(s)
+set()
+
+
+
+DICTIONARY:
+it is mutable and unordered. stores data in form of key and value pair.
+it is like hash table
+key is unique, values can have any datatype
+# Creating a Dictionary
+d = {10 : "hello", 20 : "geek", "hello" : "world", 2.0 : 55}
+print(d)
+{10: 'hello', 20: 'geek', 'hello': 'world', 2.0: 55}
+
+#accessing items
+d = {"name": "Kat", "age": 21}
+
+print(d["name"])     # Access using key
+print(d.get("age"))  # Access using get()
+Kat
+21
+
+#updating and adding new element
+d = {"name": "Sam"}
+
+d["age"] = 21        # Adding a new key-value pair
+d["name"] = "Alex"   # Updating an existing value
+print(d)
+{'name': 'Alex', 'age': 21}
+
+#removing items
+d = {"a": 1, "b": 2}
+
+val = d.pop("a")
+print(val)
+print(d)
+1
+{'b': 2}
+
+#iterating through dictionaries
+d = {"a": 1, "b": 2}
+for key in d.keys():
+    print(key)
+a
+b
+
+d = {"a": 1, "b": 2}
+for value in d.values():
+    print(value)
+1
+2
+
+d = {"a": 1, "b": 2}
+for key, value in d.items():
+    print(key, value)
+a 1
+b 2
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
