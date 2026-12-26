@@ -33,5 +33,8 @@ def get_most_selling_product(sales: str) -> tuple[str, int]:
 	min_key = min(prod_key)
 
 	return (min_key,max_value)
+
+output:
+('laptop', 3)
 		
 	
