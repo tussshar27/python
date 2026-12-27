@@ -38,3 +38,24 @@ output:
 ('laptop', 3)
 		
 	
+# pattern 2:
+# remove duplicates, keep order
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
