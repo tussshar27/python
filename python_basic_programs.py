@@ -43,3 +43,20 @@ def armstrg(a):
 
 print(armstrg(a))
 
+4. check prime or not
+i = int(input('Enter number: '))
+
+def primefunc(i):
+    flag = 1
+    for n in range(2,i):
+        if i % n != 0:
+            flag = 0
+            break
+
+    if flag == 1:
+        return 'prime'
+    else:
+        return 'not prime'
+
+print(primefunc(i))
+
