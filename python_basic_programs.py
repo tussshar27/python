@@ -10,3 +10,14 @@ def fact(i):
     return n
 
 print(fact(i))
+
+2. find simple interest 
+p = int(input('Enter principle amount '))
+t = int(input('Enter time duration '))
+r = int(input('Enter rate of interest '))
+
+def simint(p, t, r):
+    n = (p * t * r)/100
+    return n
+
+print(f' simple interest: {simint(p, t, r)}')
