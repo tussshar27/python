@@ -61,3 +61,20 @@ def primefunc(i):
 
 print(primefunc(i))
 
+5. Nth Fibonacci series
+i = int(input('Enter number: '))
+
+def fibo(i):
+    a = 0
+    b = 1
+    l = []
+    while i>0:
+        l.append(a)
+        m = a + b
+        a = b
+        b = m
+        i = i - 1
+       
+    return l
+
+print(fibo(i))
