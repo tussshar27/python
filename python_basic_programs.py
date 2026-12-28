@@ -34,7 +34,7 @@ def armstrg(a):
         p = a % 10
         q = p * pow(3)
         i = i + q
-        j = a / 10
+        a = a / 10
     return i
 
 print(armstrg(a))
