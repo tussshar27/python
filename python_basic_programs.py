@@ -84,4 +84,19 @@ print(fibo(i))
 
 
 ARRAY/LIST:
+1. Find max value from a list
+l1 = [10,20,30,40,50]
+
+m = max(l1)
+print(m)
+
+l1.sort()
+print(l1[-1])
+
+n = l1[0]     #if we give n = 0 then it will nit consider negative number from a list 
+for i in range(0, len(l1)):
+    if l1[i] > n:
+        n = l1[i]
+
+print(n)
 
