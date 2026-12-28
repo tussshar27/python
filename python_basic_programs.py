@@ -30,12 +30,16 @@ a = int(input('Enter the number:'))
 def armstrg(a):
     n = a
     i = 0
-    while(j>0):
+    while(a>0):
         p = a % 10
-        q = p * pow(3)
+        q = p ** 3
         i = i + q
-        a = a / 10
-    return i
+        a = a // 10
+
+    if i == n:
+        return f'{n} is an Armstrong number'
+    else:
+        return f'{n} is not an Armstrong number'
 
 print(armstrg(a))
 
