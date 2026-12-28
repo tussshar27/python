@@ -147,7 +147,7 @@ print(d)
 d = {"name": "Kat", "age": 21}
 
 print(d["name"])     # Access using key
-print(d.get("age"))  # Access using get()
+print(d.get("age"),0)  # Access using get(), 0 is default 
 Kat
 21
 
