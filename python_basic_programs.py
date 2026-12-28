@@ -21,3 +21,21 @@ def simint(p, t, r):
     return n
 
 print(f' simple interest: {simint(p, t, r)}')
+
+3. check number is armstrong or not 
+eg, 153 = 1³ + 5⁵ + 3³ = 153
+
+a = int(input('Enter the number:'))
+
+def armstrg(a):
+    n = a
+    i = 0
+    while(j>0):
+        p = a % 10
+        q = p * pow(3)
+        i = i + q
+        j = a / 10
+    return i
+
+print(armstrg(a))
+
