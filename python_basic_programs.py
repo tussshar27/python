@@ -93,7 +93,7 @@ print(m)
 l1.sort()
 print(l1[-1])
 
-n = l1[0]     #if we give n = 0 then it will nit consider negative number from a list 
+n = l1[0]     #if we give n = 0 then it will not consider negative number from a list as max will be 0 for negative 
 for i in range(0, len(l1)):
     if l1[i] > n:
         n = l1[i]
