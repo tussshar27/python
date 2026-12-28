@@ -47,16 +47,17 @@ print(armstrg(a))
 i = int(input('Enter number: '))
 
 def primefunc(i):
-    flag = 1
+    if i <= 1:
+        return 'not a prime' 
+    flag = 0
     for n in range(2,i):
-        if i % n != 0:
-            flag = 0
+        if i%n==0:
+            flag = 1
             break
-
     if flag == 1:
-        return 'prime'
+        return 'not a prime'
     else:
-        return 'not prime'
+        return 'prime'
 
 print(primefunc(i))
 
