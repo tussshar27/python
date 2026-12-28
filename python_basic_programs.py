@@ -1,3 +1,4 @@
+BASIC PROGRAMS:
 1. find factorial of a number 
 
 i = int(input('Enter number: '))
@@ -78,3 +79,9 @@ def fibo(i):
     return l
 
 print(fibo(i))
+
+
+
+
+ARRAY/LIST:
+
