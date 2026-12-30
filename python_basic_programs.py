@@ -122,5 +122,14 @@ der arrmul():
 
 print(arrmul())
 
+4. check if the given array us monotonic.
+arr = [2, 4, 7, 9]
+arr2 = sorted(arr)
+arr3 = sorted(arr,reverse=True)
+
+if arr == arr2 or arr == arr3:
+    print('monotonic')
+else:
+    print('non monotonic')
 
 
