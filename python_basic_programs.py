@@ -108,4 +108,19 @@ arr[:] = arr[n:] + arr[:n]
 
 print(arr)
 
+3. Find remainder of an array multiplication divided by N
+
+der arrmul():
+    arr = [10,20,30,40]
+    n = 2
+    m = 1
+
+    for i in arr:
+        m = i * m
+    a = m / n
+    return a
+
+print(arrmul())
+
+
 
