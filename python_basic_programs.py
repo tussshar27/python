@@ -89,11 +89,11 @@ l1 = [10,20,30,40,50]
 
 m = max(l1)
 print(m)
-
+-----
 l1.sort()
 print(l1[-1])
-
-n = l1[0]     #if we give n = 0 then it will not consider negative number from a list as max will be 0 for negative 
+-----
+n = l1[0]     #if we give n = 0 then it will not consider a negative number from a list as max will be 0 for negative 
 for i in range(0, len(l1)):
     if l1[i] > n:
         n = l1[i]
@@ -126,12 +126,12 @@ print(arrmul())
 arr = [2, 4, 7, 9]
 arr2 = sorted(arr)
 arr3 = sorted(arr,reverse=True)
-
+-----
 if arr == arr2 or arr == arr3:
     print('monotonic')
 else:
     print('non monotonic')
-
+-----
 inc = True
 dec = True
 for i in range(len(arr)-1):
@@ -143,6 +143,140 @@ if inc or dec:
     print('monotonic')
 else:
     print('non monotonic')
+
+5. Program to interchange the first and last elements in a list
+l1 = [10, 20, 30, 40, 50]
+
+def interchange(l1):
+    f = l1[0]
+    l = l1[-1]
+    l1[0] = l
+    l1[-1] = f
+    return l1
+
+print(interchange(l1))
+-----
+l1[0], l1[-1] = l1[-1], l1[0]
+
+6. Find length of a list
+l1 = [1,2,3,4,5]
+print(len(l1))
+-----
+c = 0
+for i in l1:
+    c = c + 1
+print(c)
+
+7. check if elements exists in list
+
+    def existsfunc():
+        l1 = [10,20,30,40,50]
+        n = 40
+        for i in l1:
+            if i == n:
+                return f'{n} exists in a list'
+        return f'{n} does not exists in a list'
+-----
+if n in l1:
+    print('Element exists in a list')
+else:
+    print('Element does not exists in a list')
+
+8. clear a list
+l1 = [10,20,30,40]
+l1.clear()
+print(l1)
+
+9. reversing a list
+l1 = [10,20,30,40,50]
+print(l1[::-1]
+-----
+l1.reverse()
+print(l1)
+
+10. find sum of all elements in a list
+l1 = [10,20,30,40]
+n = 0
+for i in l1:
+    n = n + i
+print(n)
+-----
+lc = sum([i for i in l1]) 
+print(lc)
+
+11. multiply all elements in a list
+l1 = [2,4,5]
+m = 1
+for i in l1:
+    m = m * i
+print(m)
+
+12. find smallest number in a list
+l1 = [6,10,4,9,5,2]
+l1.sort()
+print(l1[0])
+-----
+print(min(l1))
+
+13. find second largest number in a list
+l1 = [6,10,4,9,5,2]
+l1.sort()
+print(l1[-2])
+-----
+l1.sort(reverse=True)
+print(l1[1])
+
+14. program to find N largest elements from a list
+l1 = [23,46,76,53,20]
+n = 2
+
+def nlargest(l1,n):
+    l1.sort(reverse=True)
+    return l1[:n]
+
+print(nlargest(l1,n))
+-----
+l1.sort()
+print(l1[-n:])
+
+15. print all even numbers in a range
+s = 1
+e = 10
+l = []
+for i in range(1,e+1):
+    if i%2 == 0:
+        l.append(i)
+return l
+-----
+res = [i for i in range(1,e+1) if i%2==0]
+print(res)
+
+16. print all odd numbers in a range
+s = 1
+e = 10
+l = []
+for i in range(1,e+1):
+    if i%2 != 0:
+        l.append(i)
+return l
+-----
+res = [i for i in range(1,e+1) if i%2!=0]
+print(res)
+
+17. 
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
