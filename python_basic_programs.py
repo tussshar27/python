@@ -100,7 +100,7 @@ for i in range(0, len(l1)):
 
 print(n)
 
-2. Rotation of an array based on given number
+2. Split and rotate an array
 arr = [1,2,3,4,5]
 n = int(input('enter number: '))
 
