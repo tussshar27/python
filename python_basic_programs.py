@@ -117,7 +117,7 @@ der arrmul():
 
     for i in arr:
         m = i * m
-    a = m / n
+    a = m % n
     return a
 
 print(arrmul())
