@@ -263,7 +263,96 @@ return l
 res = [i for i in range(1,e+1) if i%2!=0]
 print(res)
 
-17. 
+17. print positive numbers in a list
+a = [-2, 10, 5, -43, 78]
+def positive(a):
+    for i in a:
+        if i > 0:
+            print(i)
+    return
+positive(a)
+-----
+def positive2(a):
+    b = [i for i in a if i > 0]
+    return b
+
+18. remove multiple elements from a list
+IMPORTANT: pop() removes an element using its index, whereas remove() removes an element using its value.
+l1 = [10, 20, 30, 40, 50, 60]
+r = [30, 50, 10]
+def remove(l1, r):
+    for i in r:
+        if i in l1:
+            l1.remove(i)
+    return l1
+
+remove(l1, r)
+-----
+def remove2(l1, r):
+    l2 = []
+    for i in l1:
+        if i not in r:
+            l2.append(i)
+    return l2
+
+remove2(l1, r)
+-----
+def removelist(l1, r):
+    l2 = [i for i in l1 if i not in r]
+    return l2
+
+removelist(l1, r)
+
+19. remove empty list from a list
+a = [[1,2], [], [3,4], [], [5]]
+
+def emptylist(a):
+    b = [i for i in a if i]
+    return b
+
+print(emptylist(a))
+-----
+m = []
+for i in a:
+    if i:
+        m.append(i)
+        
+20. cloning a list
+l1 = [1,2,3,4]
+l2 = l1.copy()
+print(l2)
+-----
+l2 = l1[:]
+print(l2)
+-----
+a = [i for i in l1]
+print(a)
+
+21. print duplicates from a list of integer
+l1 = [1,1,2,4,5,6,5,7]
+for i in range(0, len(l1)):
+    for j in range(i+1, len(l1)):
+        if l1[i] == l1[j]:
+            print(l1[i])
+-----
+l2 = l1.set()
+print(l2)
+
+22. print cumulative sum (running sum) af a list
+l1 = [1,2,3,4]
+
+def cumulative(l1):
+    l2 = []
+    n = 0
+    for i in l1:
+        n = i + n
+        l2.append(n)
+    return l2
+print(cumulative(l1))
+
+
+
+
 
 
 
