@@ -551,10 +551,14 @@ print(s2)
 # Output: Learning from
 
 17. program to replace duplicate words in a string.
+#TOUGH QUESTION:
+    #there are three checks:
+    #1. check in main string
+    #2. check in supporting dictionary
+    #3. check in created set
 s1 = 'Gfg is best . Gfg also has Classes now. Classes help understand better .'
-# output: 'Gfg is best . It also has Classes now. They help understand better .'
-d = {'Gfg': 'It', 'Classes': 'They'}
 l1 = s1.split(' ')
+d = {'Gfg': 'It', 'Classes': 'They'}
 s = set()
 for i, word in enumerate(l1):
     if word in d:
@@ -565,7 +569,7 @@ for i, word in enumerate(l1):
 s2 = ' '.join(l1)
 print(s2)
 # Output:
-# Gfg is best . It also has Classes now. They help understand better .
+# Gfg is best . It also has Classes now. They help understand better.
 
 
 
