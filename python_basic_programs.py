@@ -103,7 +103,6 @@ print(n)
 2. Split and rotate an array
 arr = [1,2,3,4,5]
 n = int(input('enter number: '))
-
 arr[:] = arr[n:] + arr[:n]
 
 print(arr)
@@ -369,6 +368,36 @@ print(n)
 
 
 STRING:
+1. program to check if string is palindrome or not.
+IMPORTANT: reverse() does not work with string, its a list method.
+str = 'madam'
+str2 = str[::-1]
+if str == str2:
+    print('palindrome')
+else:
+    print('not palindrome')
+
+2. reverse words in a given string.
+str = 'python is fun'
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
