@@ -521,9 +521,49 @@ s2 = '-'.join(l1)
 print(s2)
 # Output: hello,-how-are-you?
 
-15. 
+15. program to check if the given string is binary or not.
+s1 = '101011100010'
+flag = 0
+for i in s1:
+    if i not in ('0','1'):
+        flag = 1
+if flag == 0:
+    print('string is binary')
+else:
+    print('string is not bianry')
 
+16. program to find uncommon words from two strings.
+a = "Geeks for Geeks"
+b = "Learning from Geeks for Geeks"
+l1 = a.split(' ')
+l2 = b.split(' ')
+l3 = []
+for i in l2:
+    if i not in l1:
+        l3.append(i)
 
+for j in l1:
+    if j not in l2:
+        l3.append(j)
+        
+s2 = ' '.join(l3)
+print(s2)
+# Output: Learning from
+
+17. program to replace duplicate words in a string.
+s1 = 'Gfg is best . Gfg also has Classes now. Classes help understand better .'
+# output: 'Gfg is best . It also has Classes now. They help understand better .'
+d = {'Gfg': 'It', 'Classes': 'They'}
+l1 = s1.split(' ')
+s = set()
+for i, word in enumerate(l1):
+    if word in d:
+        if word in s:
+            l1[i] = d[word]
+        else:
+            s.add(word)
+s2 = ' '.join(l1)
+print(s2)
 
 
 
