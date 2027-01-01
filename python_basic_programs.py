@@ -24,8 +24,8 @@ def simint(p, t, r):
 print(f' simple interest: {simint(p, t, r)}')
 
 3. check number is armstrong or not 
+IMPORTANT: / returns float whereas // returns int
 eg, 153 = 1³ + 5⁵ + 3³ = 153
-
 a = int(input('Enter the number:'))
 
 def armstrg(a):
@@ -349,12 +349,21 @@ def cumulative(l1):
         l2.append(n)
     return l2
 print(cumulative(l1))
+-----
+l2 = [sum(l1[:i+1]) for i in range(len(l1))]
+print(l2)
 
-
-
-
-
-
+23. sum of number digits in a list
+IMPORTANT: / returns float whereas // returns int
+l1 = [123, 456, 789]
+n = 0
+for i in l1:
+    b = i
+    while(b>0):
+        a = b % 10
+        n = n + a
+        b = b // 10
+print(n)
 
 
 
