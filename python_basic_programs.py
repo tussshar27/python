@@ -379,16 +379,149 @@ else:
 
 2. reverse words in a given string.
 str = 'python is fun'
+words = str.split(' ')
+print(words)
 
+rwords = words[::-1]
+print(rwords)
 
+str2 = ' '.join(rwords)
+print(str2)
 
+3. remove letter from a string.
+str = 'hello world'
+r = 'l'
+def rletter(str,r):
+    str2 = str.replace(r, '')
+    return str2
 
+print(rletter(str,r))
+-----
+str = 'hello world'
+r = 'l'
+str2 = ''.join([s for s in str if s != r])
 
+4. check if a substring is present in a given string.
+s1 = 'geekforgeeks'
+s2 = 'for'
+if s2 in s1:
+    print('substring is present')
+else:
+    print('substring is not present')
 
+5. find words frequency.
+s1 = 'hello world hello everyone'
+w = s1.split(' ')
+print(w)
+dic = {}
+for d in w:
+    if d in dic:
+        dic[d] = dic[d] + 1
+    else:
+        dic[d] = 1
+print(dic)
 
+6. convert snake case to pascal case
+input: geeksforgeeks_is_best
+output: GeeksforgeeksIsBest
 
+s1 = 'geeksforgeeks_is_best'
+l1 = s1.split('_')            #list is created
+s2 = ''.join([i.title() for i in l1])
+print(s2)
 
+7. find length of a string
+s1 = 'hello world'
+print(len(s1))
+-----
+l = 0
+for i in s1:
+    l = l + 1
+print(l)
 
+8. program to print even length words.
+s1 = 'This is a python language'
+l1 = s1.split(' ')        #list is created
+l2 = []
+for i in l1:
+    if len(i) % 2 == 0:
+        l2.append(i)
+s2 = ' '.join(l2)
+print(s2)
+
+9. program to check string contains all vowels.
+s1 = 'education'
+l1 = ['a', 'e', 'i', 'o', 'u'] #OR l1 = 'aeiou' , below code will work same for string as well
+flag = 0
+for i in l1:
+    if i not in s1:
+        flag = 1
+
+if flag == 1:
+    print('string does not contains all the vowels')
+else:
+    print('string contains all the vowels')
+
+10. program to count the matching characters.
+s1 = 'apple'
+s2 = 'grape'
+c = 0
+s3 = set(s1)            # considering only unique values
+for i in s3:
+    if i in s2:
+        c = c + 1
+print(c)
+
+11. program to remove all the duplicates from a string.
+s1 = 'geeksforgeeks'
+s2 = set(s1)
+print(s2)
+s3 = ''.join(s2)
+print(s3)
+
+12. program to find least frequent character in a string.
+s1 = 'GeeksforGeeks'
+d1 = {}
+for i in s1:
+    if i in d1:
+        d1[i] = d1[i] + 1
+    else:
+        d1[i] = 1
+min = min(d1.values())
+for i in d1:
+    if d1[i] == min:
+        print(d1[i],i)
+# Output:
+# 1 f
+# 1 o
+# 1 r
+
+d1 = {'a': 2, 'b': 3, 'c': 5}
+print(d1['b'])
+# Output: 3
+
+13. program to find max frequent character in a string.
+#IMPORTANT QUESTION:
+s1 = 'GeeksforGeeks'
+d1 = {}
+for i in s1:
+    if i in d1:
+        d1[i] = d1[i] + 1
+    else:
+        d1[i] = 1
+m = max(d1.values())
+for i in d1:
+    if d1[i] == m:
+        print(d1[i],i)
+
+14. program to split and join a string.
+s1 = 'hello, how are you?'
+l1 = s1.split(' ')
+s2 = '-'.join(l1)
+print(s2)
+# Output: hello,-how-are-you?
+
+15. 
 
 
 
